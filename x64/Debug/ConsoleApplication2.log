@@ -1,0 +1,7 @@
+﻿  ConsoleApplication2.cpp
+C:\Users\fadi\source\repos\ConsoleApplication2\ConsoleApplication2\ConsoleApplication2.cpp(30,23): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\fadi\source\repos\ConsoleApplication2\ConsoleApplication2\ConsoleApplication2.cpp(72,30): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\fadi\source\repos\ConsoleApplication2\ConsoleApplication2\ConsoleApplication2.cpp(429,10): warning C4129: 'F': unrecognized character escape sequence
+C:\Users\fadi\source\repos\ConsoleApplication2\ConsoleApplication2\ConsoleApplication2.cpp(362,1): warning C4715: 'DeleteClientByAccountNumber': not all control paths return a value
+C:\Users\fadi\source\repos\ConsoleApplication2\ConsoleApplication2\ConsoleApplication2.cpp(333,1): warning C4715: 'UpdataClientByAccountNumber': not all control paths return a value
+  ConsoleApplication2.vcxproj -> C:\Users\fadi\source\repos\ConsoleApplication2\x64\Debug\ConsoleApplication2.exe
